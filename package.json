@@ -1,0 +1,15 @@
+{
+  "name": "actividad_2_6_cheerio",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Evaluación de exploración de JavaScript en backend + Cheerio",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node src/app.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "express": "^4.19.2"
+  }
+}
